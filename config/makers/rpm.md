@@ -6,10 +6,6 @@ description: >-
 
 # RPM
 
-{% hint style="warning" %}
-This page has moved to [`docs/config/makers/rpm.mdx`](https://github.com/electron/forge/blob/main/docs/config/makers/rpm.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/makers/rpm/).
-{% endhint %}
-
 The RPM target builds `.rpm` files, which is the standard package format for Red Hat-based Linux distributions such as [Fedora](https://fedoraproject.org/) and [Red Hat Enterprise Linux](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux) (RHEL).
 
 ## Requirements

@@ -6,10 +6,6 @@ description: >-
 
 # Auto Unpack Native Modules Plugin
 
-{% hint style="warning" %}
-This page has moved to [`docs/config/plugins/auto-unpack-natives.mdx`](https://github.com/electron/forge/blob/main/docs/config/plugins/auto-unpack-natives.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/plugins/auto-unpack-natives/).
-{% endhint %}
-
 This plugin will automatically add all native Node modules in your `node_modules` folder to the [`asar.unpack`](https://electron.github.io/packager/main/interfaces/Options.html#asar) config option in your [`packagerConfig`](../configuration.md#electron-packager-config). If your app uses native Node modules, you should probably use this to reduce loading times and disk consumption on your users' machines.
 
 ## Installation

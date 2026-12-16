@@ -4,10 +4,6 @@ description: How to write custom templates for Electron Forge.
 
 # Writing Templates
 
-{% hint style="warning" %}
-This page has moved to [`docs/advanced/extending-electron-forge/writing-templates.mdx`](https://github.com/electron/forge/blob/main/docs/advanced/extending-electron-forge/writing-templates.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/advanced/extending-electron-forge/writing-templates/).
-{% endhint %}
-
 Templates in Electron Forge implement the `ForgeTemplate` interface, namely:
 
 * `requiredForgeVersion` _(required)_ - the semantic version range of Electron Forge versions that this template supports. For example, `^6.0.0-beta.1`

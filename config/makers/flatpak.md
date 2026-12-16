@@ -4,10 +4,6 @@ description: Create a Flatpak app for your Electron app using Electron Forge.
 
 # Flatpak
 
-{% hint style="warning" %}
-This page has moved to [`docs/config/makers/flatpak.mdx`](https://github.com/electron/forge/blob/main/docs/config/makers/flatpak.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/makers/flatpak/).
-{% endhint %}
-
 [Flatpak](https://flatpak.org/) is a packaging format for Linux distributions that allows for sandboxed installation of applications in isolation from the rest of their system. In contrast, typical [deb.md](deb.md "mention") or [rpm.md](rpm.md "mention") installation methods are not sandboxed.
 
 ## Requirements

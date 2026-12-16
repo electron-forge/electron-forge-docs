@@ -4,10 +4,6 @@ description: Create a ZIP archive for your Electron app using Electron Forge.
 
 # ZIP
 
-{% hint style="warning" %}
-This page has moved to [`docs/config/makers/zip.mdx`](https://github.com/electron/forge/blob/main/docs/config/makers/zip.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/makers/zip/).
-{% endhint %}
-
 The ZIP target builds basic [.zip archives](https://en.wikipedia.org/wiki/ZIP\_\(file\_format\)) containing your packaged application. There are no platform-specific dependencies for using this maker and it will run on any platform.
 
 ## Installation

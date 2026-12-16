@@ -4,10 +4,6 @@ description: Toggle Electron functionality at package-time with Electron Fuses.
 
 # Fuses Plugin
 
-{% hint style="warning" %}
-This page has moved to [`docs/config/plugins/fuses.mdx`](https://github.com/electron/forge/blob/main/docs/config/plugins/fuses.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/plugins/fuses/).
-{% endhint %}
-
 > Added in version 6.1.0
 
 This plugin allows flipping [Electron Fuses](https://www.electronjs.org/docs/latest/tutorial/fuses) when packaging your app with Electron Forge. Fuses are bits in the Electron binary that allow certain features to be enabled/disabled when your app is packaged. In most cases, if you want to change how Electron works internally, you have to grab the source files, make any changes you need, and compile it yourself, which is a major task.

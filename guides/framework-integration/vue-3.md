@@ -4,10 +4,6 @@ description: How to create an Electron app with Vue and Electron Forge
 
 # Vue 3
 
-{% hint style="warning" %}
-This page has moved to [`docs/guides/framework-integration/vue-3.mdx`](https://github.com/electron/forge/blob/main/docs/guides/framework-integration/vue-3.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/guides/framework-integration/vue-3/).
-{% endhint %}
-
 Vue 3 can be added to Electron Forge's Vite template with a few setup steps.
 
 {% hint style="info" %}

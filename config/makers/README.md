@@ -6,10 +6,6 @@ description: >-
 
 # Makers
 
-{% hint style="warning" %}
-This page has moved to [`docs/config/makers/index.mdx`](https://github.com/electron/forge/blob/main/docs/config/makers/index.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/makers/).
-{% endhint %}
-
 Makers are Electron Forge's way of taking your packaged application and generating platform-specific distributable formats like [dmg.md](dmg.md "mention"), [appx.md](appx.md "mention"), or [flatpak.md](flatpak.md "mention") files (amongst others).
 
 Each maker has to be configured in the `makers` section of your Forge configuration. For example:

@@ -4,10 +4,6 @@ description: Modules to extend Forge's core functionality
 
 # Plugins
 
-{% hint style="warning" %}
-This page has moved to [`docs/config/plugins/index.mdx`](https://github.com/electron/forge/blob/main/docs/config/plugins/index.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/plugins/).
-{% endhint %}
-
 Electron Forge has a plugin system which allows you to extend its core functionality.
 
 By default, Forge takes a vanilla JS application and packages, makes and publishes it (see the [build-lifecycle.md](../../core-concepts/build-lifecycle.md "mention") document for more details). Plugins can execute custom logic during any of the Forge [hooks.md](../hooks.md "mention") during the build process, and can also override the [#start](../../cli.md#start "mention") command in development.

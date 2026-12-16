@@ -4,10 +4,6 @@ description: Create a Windows installer for your Electron app using Electron For
 
 # Squirrel.Windows
 
-{% hint style="warning" %}
-This page has moved to [`docs/config/makers/squirrel.windows.mdx`](https://github.com/electron/forge/blob/main/docs/config/makers/squirrel.windows.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/makers/squirrel.windows/).
-{% endhint %}
-
 The Squirrel.Windows target builds your application using the [Squirrel.Windows](https://github.com/Squirrel/Squirrel.Windows) framework. It generates three files:
 
 <table><thead><tr><th width="258">File</th><th>Description</th></tr></thead><tbody><tr><td><code>{appName} Setup.exe</code></td><td>The main executable installer for your application</td></tr><tr><td><code>{appName}-full.nupkg</code></td><td>The NuGet package file used for updates</td></tr><tr><td><code>RELEASES</code></td><td>Metadata file used to check if an update is available</td></tr></tbody></table>

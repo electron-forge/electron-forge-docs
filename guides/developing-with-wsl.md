@@ -4,10 +4,6 @@ description: 'Developing with Windows Subsystem for Linux, on Windows'
 
 # Developing with WSL
 
-{% hint style="warning" %}
-This page has moved to [`docs/guides/developing-with-wsl.mdx`](https://github.com/electron/forge/blob/main/docs/guides/developing-with-wsl.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/guides/developing-with-wsl/).
-{% endhint %}
-
 If you're using [Windows Subsystem for Linux \(WSL\)](https://docs.microsoft.com/en-us/windows/wsl/), there are some quirks to running Electron apps. Since you can run a mostly complete Linux distribution inside it, it justifiably declares itself as Linux when you're inside of it. However, as of February 2021 there is no support for running graphical apps compiled for Linux out of the box. Simply trying to run an Electron app in development that you've installed dependencies in WSL will try and fail to find an X11 server, and thus not launch.
 
 Fortunately, one of the features of WSL is that you can run Windows executables from a WSL terminal seamlessly. The caveat is that you'll need to reinstall Electron in order to pick up the prebuilt binaries for Windows instead of Linux. Inside a WSL terminal, assuming that you've installed Node.js for Linux, you can run:

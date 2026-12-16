@@ -1,9 +1,5 @@
 # Vite + TypeScript
 
-{% hint style="warning" %}
-This page has moved to [`docs/templates/vite-+-typescript.mdx`](https://github.com/electron/forge/blob/main/docs/templates/vite-+-typescript.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/templates/vite-+-typescript/).
-{% endhint %}
-
 {% hint style="info" %}
 As of Electron Forge v7.5.0, Vite support for Electron Forge has been marked as **experimental** in order to reflect its stage in development and to provide maintainers with the ability to release fixes and improvements rapidly. Future minor releases may contain breaking changes, but migration steps will be listed in release notes.\
 \

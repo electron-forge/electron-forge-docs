@@ -4,10 +4,6 @@ description: Set up your Forge configuration to use TypeScript
 
 # TypeScript Setup
 
-{% hint style="warning" %}
-This page has moved to [`docs/config/typescript-configuration.mdx`](https://github.com/electron/forge/blob/main/docs/config/typescript-configuration.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/typescript-configuration/).
-{% endhint %}
-
 ## Installation
 
 As of [Forge v7.8.1](https://github.com/electron/forge/releases/tag/v7.8.1), Electron Forge loads `forge.config.ts` files without any additional configuration using [`jiti`](https://github.com/unjs/jiti).

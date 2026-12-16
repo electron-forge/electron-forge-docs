@@ -4,10 +4,6 @@ description: How to create an Electron app with React, TypeScript, and Electron 
 
 # React with TypeScript
 
-{% hint style="warning" %}
-This page has moved to [`docs/guides/framework-integration/react-with-typescript.mdx`](https://github.com/electron/forge/blob/main/docs/guides/framework-integration/react-with-typescript.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/guides/framework-integration/react-with-typescript/).
-{% endhint %}
-
 Adding React support to the TypeScript + Webpack template is fairly straightforward and doesn't require a complicated boilerplate to get started.
 
 {% hint style="info" %}

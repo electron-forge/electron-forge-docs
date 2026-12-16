@@ -3,8 +3,6 @@ description: Quickly scaffold an Electron project with a full build pipeline
 ---
 
 > **These docs have moved.** Electron Forge's documentation now lives in the [`docs/` folder of electron/forge](https://github.com/electron/forge/tree/main/docs) and is published at [forge.electronjs.org](https://forge.electronjs.org/). Please open issues and pull requests on [electron/forge](https://github.com/electron/forge). This repository is no longer updated.
->
-> This page has moved to [`docs/index.mdx`](https://github.com/electron/forge/blob/main/docs/index.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/getting-started/).
 
 # Getting Started
 

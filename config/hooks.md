@@ -4,10 +4,6 @@ description: Specify custom build logic with asynchronous callback functions
 
 # Hooks
 
-{% hint style="warning" %}
-This page has moved to [`docs/config/hooks.mdx`](https://github.com/electron/forge/blob/main/docs/config/hooks.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/hooks/).
-{% endhint %}
-
 In Electron Forge, hooks are asynchronous callback functions that allow you to insert your own logic at different points in the development or build process.
 
 Each hook function comes with the Forge configuration object as a first parameter.

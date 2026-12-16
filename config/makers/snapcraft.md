@@ -4,10 +4,6 @@ description: Create a Snap package for your Electron app using Electron Forge.
 
 # Snapcraft
 
-{% hint style="warning" %}
-This page has moved to [`docs/config/makers/snapcraft.mdx`](https://github.com/electron/forge/blob/main/docs/config/makers/snapcraft.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/makers/snapcraft/).
-{% endhint %}
-
 The [Snapcraft](https://snapcraft.io/) target builds `.snap` files, which is the packaging format created and sponsored by Canonical, the company behind Ubuntu. It is a sandboxed package format that lets users of various Linux distributions install your application in an isolated environment on their machine.
 
 ## Requirements
