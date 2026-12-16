@@ -6,7 +6,7 @@ hidden: true
 # Parcel
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/guides/framework-integration/parcel/). This site is no longer updated.
+This page has moved to [`docs/guides/framework-integration/parcel.mdx`](https://github.com/electron/forge/blob/main/docs/guides/framework-integration/parcel.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/guides/framework-integration/parcel/).
 {% endhint %}
 
 Unfortunately, Parcel 1 does not have the necessary integration points or native module support to be able to have its own plugin. However, if you wish to do the integration yourself, [Electron Fiddle](https://electronjs.org/fiddle) can be used [as a model for how to use Electron Forge in conjunction with Parcel 1](https://github.com/electron/fiddle/blob/v0.19.0/tools/parcel-build.js).

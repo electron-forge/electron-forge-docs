@@ -5,7 +5,7 @@ description: An overview of Forge and its role in shipping Electron apps.
 # Why Electron Forge
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/core-concepts/why-electron-forge/). This site is no longer updated.
+This page has moved to [`docs/core-concepts/why-electron-forge.mdx`](https://github.com/electron/forge/blob/main/docs/core-concepts/why-electron-forge.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/core-concepts/why-electron-forge/).
 {% endhint %}
 
 ## Motivation

@@ -1,7 +1,7 @@
 # Nucleus
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/publishers/nucleus/). This site is no longer updated.
+This page has moved to [`docs/config/publishers/nucleus.mdx`](https://github.com/electron/forge/blob/main/docs/config/publishers/nucleus.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/publishers/nucleus/).
 {% endhint %}
 
 The Nucleus target publishes all your artifacts to an instance of Nucleus Update Server, this update service supports all three platforms. Check out the README at [`atlassian/nucleus`](https://github.com/atlassian/nucleus) for more information on this project.

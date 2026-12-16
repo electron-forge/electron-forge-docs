@@ -5,7 +5,7 @@ description: How Forge takes your app code from development to distribution.
 # Build Lifecycle
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/core-concepts/build-lifecycle/). This site is no longer updated.
+This page has moved to [`docs/core-concepts/build-lifecycle.mdx`](https://github.com/electron/forge/blob/main/docs/core-concepts/build-lifecycle.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/core-concepts/build-lifecycle/).
 {% endhint %}
 
 Once your app is ready to be released, Electron Forge can handle the rest to make sure it gets into your users' hands. The complete build flow for Electron Forge can be broken down into three smaller steps:

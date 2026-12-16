@@ -5,7 +5,7 @@ description: Set up automatic updates for your Electron application
 # Auto Update
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/advanced/auto-update/). This site is no longer updated.
+This page has moved to [`docs/advanced/auto-update.mdx`](https://github.com/electron/forge/blob/main/docs/advanced/auto-update.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/advanced/auto-update/).
 {% endhint %}
 
 Setting up Auto Updates in your app with Electron Forge is mostly the same process [as described in the Electron docs](https://electronjs.org/docs/tutorial/updates). Forge enhances your workflow by publishing your app to the right place for you. There are three main ways you can do auto updates.

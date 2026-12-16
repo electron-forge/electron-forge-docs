@@ -5,7 +5,7 @@ description: Transform and bundle code for your Electron Forge app with Vite.
 # Vite Plugin
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/plugins/vite/). This site is no longer updated.
+This page has moved to [`docs/config/plugins/vite.mdx`](https://github.com/electron/forge/blob/main/docs/config/plugins/vite.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/plugins/vite/).
 {% endhint %}
 
 {% hint style="info" %}

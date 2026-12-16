@@ -5,7 +5,7 @@ description: Toggle Electron functionality at package-time with Electron Fuses.
 # Fuses Plugin
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/plugins/fuses/). This site is no longer updated.
+This page has moved to [`docs/config/plugins/fuses.mdx`](https://github.com/electron/forge/blob/main/docs/config/plugins/fuses.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/plugins/fuses/).
 {% endhint %}
 
 > Added in version 6.1.0

@@ -2,11 +2,11 @@
 description: Quickly scaffold an Electron project with a full build pipeline
 ---
 
-# Getting Started
+> **These docs have moved.** Electron Forge's documentation now lives in the [`docs/` folder of electron/forge](https://github.com/electron/forge/tree/main/docs) and is published at [forge.electronjs.org](https://forge.electronjs.org/). Please open issues and pull requests on [electron/forge](https://github.com/electron/forge). This repository is no longer updated.
+>
+> This page has moved to [`docs/index.mdx`](https://github.com/electron/forge/blob/main/docs/index.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/getting-started/).
 
-{% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/getting-started/). This site is no longer updated.
-{% endhint %}
+# Getting Started
 
 Electron Forge is an all-in-one tool for packaging and distributing Electron applications. It combines many single-purpose packages to create a full build pipeline that works out of the box, complete with code signing, installers, and artifact publishing. For advanced workflows, custom build logic can be added in the Forge lifecycle through its [Plugin API](config/plugins/). Custom build and storage targets can be handled by creating your own [Makers](config/makers/) and [Publishers](config/publishers/).
 

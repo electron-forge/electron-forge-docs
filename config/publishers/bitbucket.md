@@ -1,7 +1,7 @@
 # Bitbucket
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/publishers/bitbucket/). This site is no longer updated.
+This page has moved to [`docs/config/publishers/bitbucket.mdx`](https://github.com/electron/forge/blob/main/docs/config/publishers/bitbucket.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/publishers/bitbucket/).
 {% endhint %}
 
 The Bitbucket publish target allows you to publish your artifacts directly to Bitbucket where users will be able to download them.

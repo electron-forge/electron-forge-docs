@@ -5,7 +5,7 @@ description: Create an MSI file for your Electron app on Windows using Electron 
 # WiX MSI
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/makers/wix-msi/). This site is no longer updated.
+This page has moved to [`docs/config/makers/wix-msi.mdx`](https://github.com/electron/forge/blob/main/docs/config/makers/wix-msi.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/makers/wix-msi/).
 {% endhint %}
 
 The WiX MSI target builds `.msi` files, which are "traditional" Windows installer files.

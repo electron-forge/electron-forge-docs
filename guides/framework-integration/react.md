@@ -5,7 +5,7 @@ description: How to create an Electron app with React and Electron Forge
 # React
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/guides/framework-integration/react/). This site is no longer updated.
+This page has moved to [`docs/guides/framework-integration/react.mdx`](https://github.com/electron/forge/blob/main/docs/guides/framework-integration/react.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/guides/framework-integration/react/).
 {% endhint %}
 
 Adding React support to the Webpack template doesn't require a complicated boilerplate to get started.

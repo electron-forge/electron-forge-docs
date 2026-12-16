@@ -7,7 +7,7 @@ description: >-
 # deb
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/makers/deb/). This site is no longer updated.
+This page has moved to [`docs/config/makers/deb.mdx`](https://github.com/electron/forge/blob/main/docs/config/makers/deb.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/makers/deb/).
 {% endhint %}
 
 The deb target builds [`.deb` packages](https://www.debian.org/doc/manuals/debian-faq/pkg-basics.en.html), which are the standard package format for Debian-based Linux distributions such as [Ubuntu](https://ubuntu.com/).

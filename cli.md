@@ -5,7 +5,7 @@ description: How to use the command line interface (CLI) commands for Electron F
 # CLI
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/cli/). This site is no longer updated.
+This page has moved to [`docs/cli.mdx`](https://github.com/electron/forge/blob/main/docs/cli.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/cli/).
 {% endhint %}
 
 ## Overview

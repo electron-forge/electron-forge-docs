@@ -5,7 +5,7 @@ description: Modules to extend Forge's core functionality
 # Plugins
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/plugins/). This site is no longer updated.
+This page has moved to [`docs/config/plugins/index.mdx`](https://github.com/electron/forge/blob/main/docs/config/plugins/index.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/plugins/).
 {% endhint %}
 
 Electron Forge has a plugin system which allows you to extend its core functionality.

@@ -5,7 +5,7 @@ description: Publishing your Electron app artifacts to a Google Cloud Storage bu
 # Google Cloud Storage
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/publishers/gcs/). This site is no longer updated.
+This page has moved to [`docs/config/publishers/gcs.mdx`](https://github.com/electron/forge/blob/main/docs/config/publishers/gcs.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/publishers/gcs/).
 {% endhint %}
 
 {% hint style="info" %}

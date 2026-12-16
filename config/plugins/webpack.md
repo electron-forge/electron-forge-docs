@@ -5,7 +5,7 @@ description: Transform and bundle code for your Electron Forge app with webpack.
 # Webpack Plugin
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/plugins/webpack/). This site is no longer updated.
+This page has moved to [`docs/config/plugins/webpack.mdx`](https://github.com/electron/forge/blob/main/docs/config/plugins/webpack.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/plugins/webpack/).
 {% endhint %}
 
 This plugin makes it easy to set up standard [webpack](https://webpack.js.org/) tooling to compile both your main process code and your renderer process code, with built-in support for [Hot Module Replacement (HMR)](https://webpack.js.org/concepts/hot-module-replacement/) in the renderer process and support for multiple renderers.

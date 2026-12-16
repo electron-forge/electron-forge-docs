@@ -1,7 +1,7 @@
 # Extending Electron Forge
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/advanced/extending-electron-forge/). This site is no longer updated.
+This page has moved to [`docs/advanced/extending-electron-forge/index.mdx`](https://github.com/electron/forge/blob/main/docs/advanced/extending-electron-forge/index.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/advanced/extending-electron-forge/).
 {% endhint %}
 
 Electron Forge is designed to be easily extendable by third parties with whatever build logic you need. The build flow for Electron Forge is split into two main sections, `make` and `publish`, and you can define custom targets for each of those commands. For everything else we have a Plugin API which allows you to hook into pretty much any part of Forge's standard build process and do whatever you want.

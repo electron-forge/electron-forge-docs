@@ -5,7 +5,7 @@ description: Create a .pkg file for your Electron app on macOS using Electron Fo
 # pkg
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/makers/pkg/). This site is no longer updated.
+This page has moved to [`docs/config/makers/pkg.mdx`](https://github.com/electron/forge/blob/main/docs/config/makers/pkg.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/makers/pkg/).
 {% endhint %}
 
 The pkg target builds a `.pkg` installer for macOS. These are used to upload your application to the Mac App Store (MAS), or can be used as an alternate distribution method to users outside of the app store.

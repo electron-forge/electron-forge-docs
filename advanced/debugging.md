@@ -1,7 +1,7 @@
 # Debugging
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/advanced/debugging/). This site is no longer updated.
+This page has moved to [`docs/advanced/debugging.mdx`](https://github.com/electron/forge/blob/main/docs/advanced/debugging.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/advanced/debugging/).
 {% endhint %}
 
 In Electron apps, the main and renderer processes have different debugging mechanisms:

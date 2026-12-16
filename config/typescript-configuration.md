@@ -5,7 +5,7 @@ description: Set up your Forge configuration to use TypeScript
 # TypeScript Setup
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/typescript-configuration/). This site is no longer updated.
+This page has moved to [`docs/config/typescript-configuration.mdx`](https://github.com/electron/forge/blob/main/docs/config/typescript-configuration.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/typescript-configuration/).
 {% endhint %}
 
 ## Installation

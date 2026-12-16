@@ -1,7 +1,7 @@
 # GitHub
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/publishers/github/). This site is no longer updated.
+This page has moved to [`docs/config/publishers/github.mdx`](https://github.com/electron/forge/blob/main/docs/config/publishers/github.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/publishers/github/).
 {% endhint %}
 
 The GitHub Publisher uploads your artifacts to GitHub Releases, which allows your users to download the files straight from your repository. If your repository is open-source, you can use [update.electronjs.org](https://github.com/electron/update.electronjs.org) to get a free hosted update service (see [#auto-updating-from-github](github.md#auto-updating-from-github "mention") below).

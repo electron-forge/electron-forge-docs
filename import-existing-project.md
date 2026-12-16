@@ -16,7 +16,7 @@ layout:
 # Importing an Existing Project
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/import-existing-project/). This site is no longer updated.
+This page has moved to [`docs/import-existing-project.mdx`](https://github.com/electron/forge/blob/main/docs/import-existing-project.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/import-existing-project/).
 {% endhint %}
 
 If you already have an Electron app and want to try out Electron Forge, you can either use Forge's `import` script or manually configure Forge yourself.

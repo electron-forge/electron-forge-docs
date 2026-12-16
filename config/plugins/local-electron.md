@@ -5,7 +5,7 @@ description: Integrate a local build of Electron into your Forge app.
 # Local Electron Plugin
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/plugins/local-electron/). This site is no longer updated.
+This page has moved to [`docs/config/plugins/local-electron.mdx`](https://github.com/electron/forge/blob/main/docs/config/plugins/local-electron.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/plugins/local-electron/).
 {% endhint %}
 
 {% hint style="info" %}

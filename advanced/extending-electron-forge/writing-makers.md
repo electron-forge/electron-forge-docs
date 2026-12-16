@@ -1,7 +1,7 @@
 # Writing Makers
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/advanced/extending-electron-forge/writing-makers/). This site is no longer updated.
+This page has moved to [`docs/advanced/extending-electron-forge/writing-makers.mdx`](https://github.com/electron/forge/blob/main/docs/advanced/extending-electron-forge/writing-makers.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/advanced/extending-electron-forge/writing-makers/).
 {% endhint %}
 
 An Electron Forge Maker has to export a single class that extends our base maker. The base maker can be depended on by installing`@electron-forge/maker-base`.

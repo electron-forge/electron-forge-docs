@@ -7,7 +7,7 @@ description: >-
 # AppX
 
 {% hint style="warning" %}
-These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/makers/appx/). This site is no longer updated.
+This page has moved to [`docs/config/makers/appx.mdx`](https://github.com/electron/forge/blob/main/docs/config/makers/appx.mdx) in the electron/forge repo, published at [forge.electronjs.org](https://forge.electronjs.org/config/makers/appx/).
 {% endhint %}
 
 The AppX target builds `.appx` packages which are designed to target the [Microsoft Store](https://apps.microsoft.com/home).
