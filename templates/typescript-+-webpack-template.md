@@ -4,6 +4,10 @@ description: Create a new Electron app with webpack and TypeScript.
 
 # Webpack + Typescript
 
+{% hint style="warning" %}
+These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/templates/typescript-+-webpack-template/). This site is no longer updated.
+{% endhint %}
+
 To get you up and running as fast as possible with [TypeScript](https://www.typescriptlang.org/) and [webpack](https://webpack.js.org/), we provide a template that makes use of the [`@electron-forge/plugin-webpack` module](../config/plugins/webpack.md) with sane TypeScript configuration defaults.
 
 ```bash

@@ -6,6 +6,10 @@ description: >-
 
 # Signing a Windows app
 
+{% hint style="warning" %}
+These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/guides/code-signing/code-signing-windows/). This site is no longer updated.
+{% endhint %}
+
 ## Using traditional certificates
 
 {% hint style="warning" %}

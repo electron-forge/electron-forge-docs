@@ -1,5 +1,9 @@
 # Debugging
 
+{% hint style="warning" %}
+These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/advanced/debugging/). This site is no longer updated.
+{% endhint %}
+
 In Electron apps, the main and renderer processes have different debugging mechanisms:
 
 * Renderer processes can be debugged using Chromium DevTools.

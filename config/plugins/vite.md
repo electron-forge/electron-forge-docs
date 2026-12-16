@@ -4,6 +4,10 @@ description: Transform and bundle code for your Electron Forge app with Vite.
 
 # Vite Plugin
 
+{% hint style="warning" %}
+These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/plugins/vite/). This site is no longer updated.
+{% endhint %}
+
 {% hint style="info" %}
 As of Electron Forge v7.5.0, Vite support for Electron Forge has been marked as **experimental** in order to reflect its stage in development and to provide maintainers with the ability to release fixes and improvements rapidly. Future minor releases may contain breaking changes, but migration steps will be listed in release notes.\
 \

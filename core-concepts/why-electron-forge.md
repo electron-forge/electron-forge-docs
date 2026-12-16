@@ -4,6 +4,10 @@ description: An overview of Forge and its role in shipping Electron apps.
 
 # Why Electron Forge
 
+{% hint style="warning" %}
+These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/core-concepts/why-electron-forge/). This site is no longer updated.
+{% endhint %}
+
 ## Motivation
 
 Application packaging and distribution has always been handled outside of the core Electron framework. In Electron's early days as a part of the [Atom editor](https://atom.io/), it was common for app developers to prepare their application for distribution by manually editing the Electron binary.

@@ -6,6 +6,10 @@ description: >-
 
 # deb
 
+{% hint style="warning" %}
+These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/makers/deb/). This site is no longer updated.
+{% endhint %}
+
 The deb target builds [`.deb` packages](https://www.debian.org/doc/manuals/debian-faq/pkg-basics.en.html), which are the standard package format for Debian-based Linux distributions such as [Ubuntu](https://ubuntu.com/).
 
 ## Requirements

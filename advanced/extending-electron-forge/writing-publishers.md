@@ -1,5 +1,9 @@
 # Writing Publishers
 
+{% hint style="warning" %}
+These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/advanced/extending-electron-forge/writing-publishers/). This site is no longer updated.
+{% endhint %}
+
 An Electron Forge Publisher has to export a single class that extends the base publisher. The base plugin can be depended on by installing`@electron-forge/publisher-base`.
 
 Check out the interface of [`PublisherBase`](https://js.electronforge.io/modules/_electron_forge_publisher_base.html) for more advanced API details.

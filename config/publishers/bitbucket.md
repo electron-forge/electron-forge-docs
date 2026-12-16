@@ -1,5 +1,9 @@
 # Bitbucket
 
+{% hint style="warning" %}
+These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/publishers/bitbucket/). This site is no longer updated.
+{% endhint %}
+
 The Bitbucket publish target allows you to publish your artifacts directly to Bitbucket where users will be able to download them.
 
 {% hint style="warning" %}

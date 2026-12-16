@@ -6,6 +6,10 @@ description: >-
 
 # MSIX
 
+{% hint style="warning" %}
+These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/makers/msix/). This site is no longer updated.
+{% endhint %}
+
 {% hint style="info" %}
 
 MSIX support was added in Electron Forge v7.10 and is currently **experimental**. Breaking changes to the configuration may be introduced between releases.

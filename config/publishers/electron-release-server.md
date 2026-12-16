@@ -1,5 +1,9 @@
 # Electron Release Server
 
+{% hint style="warning" %}
+These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/publishers/electron-release-server/). This site is no longer updated.
+{% endhint %}
+
 The Electron Release Server target publishes all your artifacts to a hosted instance of [Electron Release Server](https://github.com/ArekSredzki/electron-release-server).
 
 Please note that Electron Release Server is a community powered project and is not associated with Electron Forge or the Electron project directly.

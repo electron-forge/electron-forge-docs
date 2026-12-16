@@ -4,6 +4,10 @@ description: Generate a DMG with Electron Forge to distribute your Electron app 
 
 # DMG
 
+{% hint style="warning" %}
+These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/makers/dmg/). This site is no longer updated.
+{% endhint %}
+
 The DMG target builds Apple Disk Image (`.dmg`) files, which are the standard format for sharing macOS apps. The DMG acts like a ZIP file, but provides an easy way for users to take the app and put it in the `/Applications` directory.
 
 {% include "../../.gitbook/includes/static-file-auto-updates-wi....md" %}

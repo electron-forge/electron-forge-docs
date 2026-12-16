@@ -4,6 +4,10 @@ description: Integrate a local build of Electron into your Forge app.
 
 # Local Electron Plugin
 
+{% hint style="warning" %}
+These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/plugins/local-electron/). This site is no longer updated.
+{% endhint %}
+
 {% hint style="info" %}
 This plugin should only be used by people who are building Electron locally themselves. If you want to use a fork of Electron, check out the [environment variables](https://github.com/electron/get#usage) you can use to configure `@electron/get`.
 {% endhint %}

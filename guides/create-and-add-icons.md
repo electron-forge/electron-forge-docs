@@ -6,6 +6,10 @@ description: >-
 
 # Custom App Icons
 
+{% hint style="warning" %}
+These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/guides/create-and-add-icons/). This site is no longer updated.
+{% endhint %}
+
 ## Generating an icon
 
 Generating your icon can be done using various conversion tools found online. It is recommended to start with a 1024x1024px image before converting it to the formats required by each platform.

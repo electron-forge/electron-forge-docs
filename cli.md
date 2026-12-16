@@ -4,6 +4,10 @@ description: How to use the command line interface (CLI) commands for Electron F
 
 # CLI
 
+{% hint style="warning" %}
+These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/cli/). This site is no longer updated.
+{% endhint %}
+
 ## Overview
 
 Forge's CLI is the main way to run Electron Forge commands. It consists of a thin wrapper for its core API. Configuration for these commands is done through your [Forge configuration](config/configuration.md) object.

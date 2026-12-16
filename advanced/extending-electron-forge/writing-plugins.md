@@ -1,5 +1,9 @@
 # Writing Plugins
 
+{% hint style="warning" %}
+These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/advanced/extending-electron-forge/writing-plugins/). This site is no longer updated.
+{% endhint %}
+
 An Electron Forge Plugin has to export a single class that extends our base plugin. The base plugin can be depended on by installing`@electron-forge/plugin-base`. It can implement two methods, neither are required.
 
 ### `getHooks(): ForgeMultiHookMap`

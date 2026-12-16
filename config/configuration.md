@@ -4,6 +4,10 @@ description: How to configure Electron Forge
 
 # Overview
 
+{% hint style="warning" %}
+These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/configuration/). This site is no longer updated.
+{% endhint %}
+
 Electron Forge configuration is centralized in a single configuration object. You can specify this config in your package.json on the `config.forge` property. This property can be in one of two forms:
 
 * An object containing your entire Forge configuration.

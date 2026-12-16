@@ -1,5 +1,9 @@
 # Snapcraft
 
+{% hint style="warning" %}
+These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/publishers/snapcraft/). This site is no longer updated.
+{% endhint %}
+
 The Snapcraft target publishes your `.snap` artifacts to the [Snap Store](https://snapcraft.io/store). All configuration of your package is done via the [snapcraft.md](../makers/snapcraft.md "mention") maker.
 
 ## Requirements

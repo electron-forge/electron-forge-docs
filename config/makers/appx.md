@@ -6,6 +6,10 @@ description: >-
 
 # AppX
 
+{% hint style="warning" %}
+These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/config/makers/appx/). This site is no longer updated.
+{% endhint %}
+
 The AppX target builds `.appx` packages which are designed to target the [Microsoft Store](https://apps.microsoft.com/home).
 
 ## Requirements

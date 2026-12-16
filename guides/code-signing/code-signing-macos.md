@@ -6,6 +6,10 @@ description: >-
 
 # Signing a macOS app
 
+{% hint style="warning" %}
+These docs have moved to [forge.electronjs.org](https://forge.electronjs.org/guides/code-signing/code-signing-macos/). This site is no longer updated.
+{% endhint %}
+
 On macOS, there are two layers of security technology for application distribution: **code signing** and **notarization**.
 
 * **Code Signing** is the act of certifying the identity of the app's author and ensuring it was not tampered with before distribution.
